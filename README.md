@@ -1,5 +1,12 @@
 # CrisisLens
 
+> **At a glance:** A disaster-response prototype that brings incident reports into a map and uses explainable triage to support human decisions.
+>
+> **Explore:** [Key features](#10-key-features) · [Setup](#15-installation) · [Demo walkthrough](docs/demo-guide.md) · [Limitations](#24-limitations)
+>
+> This is a prototype for exploration, not a substitute for verified information or emergency command decisions.
+
+
 > An AI-powered disaster intelligence platform that transforms fragmented emergency evidence into a living, explainable crisis map.
 
 [![Status](https://img.shields.io/badge/status-active-success.svg)](#)
